@@ -24,7 +24,7 @@ Six tools, exposed over MCP via [FastMCP](https://github.com/jlowin/fastmcp):
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/claude-vision-mcp.git
+git clone https://github.com/wonderstone843/claude-vision-mcp.git
 cd claude-vision-mcp
 pip install -e .
 playwright install chromium   # only needed for capture_webpage_tool
